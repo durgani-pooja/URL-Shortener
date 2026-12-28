@@ -295,6 +295,3 @@ B.Tech | Computer Science and Data Science
 
 [GitHub Profile](https://github.com/durgani-pooja) · [Project Repository](https://github.com/durgani-pooja/URL-Shortener)
 
----
-
-*Developed as a software engineering project to demonstrate full-stack development, backend architecture, API engineering, caching, and scalable application design.*
